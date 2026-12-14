@@ -3,6 +3,8 @@
 ## Overview
 Deployed a Windows 10 honeypot VM in Azure, forwarded security logs to Microsoft Sentinel, and built a live attack map to visualize real-world brute-force attacks by geolocation.
 
+It took a while for my VM to get attacked but after 30 minutes it began to pick up traction. My first 2 attacks came from Dublin and Germany. The 2 users only tried a total of 6 times to break in, but the third user seemed to go insane. Said person attacked roughly 4,320 times within a spam of 2hrs. That # opened my eyes to how hackers will try relentlessly to break in, which I can only assume that the hacker tried a bruteforce method. This Lab was overall very interesting and I loved that I was able to visually see the desolate/desperate login attempts. A lab such as this only half the problem though because I hadn’t set up any incident response or alerts to prevent/deter attackers from making continuous attempts. Ultimately, this is the "crown jewel" of the project. This is what you put at the very top of your project summary because it proves you know how to build a deliverable that a management team or business stakeholders can understand.
+
 **Tools used:** Microsoft Azure, Microsoft Sentinel, Log Analytics Workspace, KQL, Windows 10
 
 ---
@@ -50,6 +52,7 @@ Imported a 54,000-row IP geolocation watchlist into Sentinel. Used an ipv4_looku
 ---
 
 ## Step 6 – Built the Live Attack Map
-<img width="700" src="https://github.com/user-attachments/assets/fba52983-9675-4866-b66d-0b755791e62e" />
+<img width="1536" height="718" alt="image" src="https://github.com/user-attachments/assets/15955436-81b5-4c5a-8ff6-c3f859dd3f54" />
 
-Built a custom Sentinel Workbook to visualize attack data on a live world map. The largest clusters came from Czechia (32.6K) and the Netherlands (23.2K), with additional hits from the Philippines, India, South Korea, and the United States.
+Built a custom Sentinel Workbook to visualize attack data on a live world map. Attacks came from Dublin, Netherlands (2.96K), and Germany
+.
